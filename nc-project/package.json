@@ -1,0 +1,15 @@
+{
+  "name": "naturecare-playwright-demo",
+  "version": "1.0.0",
+  "description": "Level 2 Playwright testing demo for the NatureCare IoT watering site.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "http-server": "^14.1.1"
+  }
+}
